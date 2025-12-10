@@ -2,9 +2,9 @@
   "name": "cirrusled_api",
   "version": "0.0.1",
   "description": "NestJS application for processing and querying controller outages.",
-  "author": "Gemini",
+  "author": "Hamilton Wang <hamilton@aiart.io>",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": {
     "build": "nest build",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
